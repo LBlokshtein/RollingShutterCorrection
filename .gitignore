@@ -1,0 +1,42 @@
+# Python bytecode and test/type-checker caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and package metadata
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+
+# Local captures, calibration results, and app settings
+/data/
+
+# PyInstaller build output
+/build/
+/dist/
+
+# Local editor/workspace settings
+.vscode/
+.idea/
+
+# Local scratch notes and conversation artifacts
+/image_processing/Notes-ToDo.txt
+/image_processing/Untitled-1.png
+
+# Local secrets and logs
+.env
+.env.*
+!.env.example
+*.log
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
