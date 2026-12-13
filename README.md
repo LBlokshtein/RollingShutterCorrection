@@ -1,6 +1,6 @@
 # Rolling Shutter Correction
 
-Python based windows desktop application with GUI for camera configuration, rolling-shutter timing measurement, camera/IMU calibration, and offline image correction.
+Python based Windows desktop application with GUI for camera configuration, rolling-shutter timing measurement, camera/IMU calibration, and offline image correction.
 
 The application is built with Python and PyQt5. Camera access is provided by `DirectShow_Wrapper`; ESP32 telemetry is read over a serial COM port.
 
@@ -8,7 +8,7 @@ New to the project? Start with the [step-by-step User Guide](docs/USER_GUIDE.md)
 
 ## Requirements
 
-**Important: this is not a software-only or plug-and-play project.** To capture new rolling-shutter timing or camera/IMU data, you will need to build and wire the physical characterization rig described in [Rolling Shutter Characterization](https://github.com/LBlokshtein/Rolling_Shutter_Characterization). The hardware repository provides the buldo f materials (BOM), build information, firmware, and wiring/pinout details. Plan for a separate hardware assembly and wiring task before starting these workflows.
+**Important: this is not a software-only or plug-and-play project.** To capture new rolling-shutter timing or camera/IMU data, you will need to build and wire the physical characterization rig described in [Rolling Shutter Characterization](https://github.com/LBlokshtein/Rolling_Shutter_Characterization). The hardware repository provides the list of components, build information, firmware, and wiring/pinout details. Plan for a separate hardware assembly and wiring task before starting these workflows.
 
 ![Annotated characterization rig showing the UVC camera, ICM-20602 IMU, ESP32-WROOM-32D, 8-bit LED bar, shared ground, and switch.](docs/images/setup/characterization-rig-annotated.png)
 
