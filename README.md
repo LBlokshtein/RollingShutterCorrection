@@ -47,15 +47,9 @@ This corrects rotational rolling-shutter distortion in recorded datasets. It doe
 
 ### Real correction results
 
-These are real comparison frames from the application. Each image shows the original capture and its corrected result.
-Raw on top, corrected on the bottom.
+The animated WebP below plays directly in the README and shows the original capture above its corrected result.
 
-[Watch the full comparison video (MP4)](docs/videos/real-correction-comparison.mp4).
-
-<video controls width="720">
-  <source src="https://raw.githubusercontent.com/LBlokshtein/RollingShutterCorrection/main/docs/videos/real-correction-comparison.mp4" type="video/mp4">
-  <a href="docs/videos/real-correction-comparison.mp4">Open the video</a>
-</video>
+![Animated comparison of the original camera frame and rolling-shutter-corrected result, with the original above and corrected frame below.](docs/images/results/demo-final-blocks-2026-12-07.webp)
 
 | Frame 51 | Frame 246 | Frame 343 |
 | --- | --- | --- |
