@@ -51,9 +51,9 @@ The animated WebP below plays directly in the README and shows the original capt
 
 ![Animated comparison of the original camera frame and rolling-shutter-corrected result, with the original above and corrected frame below.](docs/images/results/demo-final-blocks-2026-12-07.webp)
 
-| Frame 51 | Frame 246 | Frame 343 |
+| Snapshot 1 | Snapshot 2 | Snapshot 3 |
 | --- | --- | --- |
-| ![Frame 51: original above, corrected below](docs/images/results/correction-frame-0051.png) | ![Frame 246: original above, corrected below](docs/images/results/correction-frame-0246.png) | ![Frame 343: original above, corrected below](docs/images/results/correction-frame-0343.png) |
+| ![Snapshot 1 : original above, corrected below](docs/images/results/correction-frame-0051.png) | ![Snapshot 2 : original above, corrected below](docs/images/results/correction-frame-0246.png) | ![Snapshot 3 : original above, corrected below](docs/images/results/correction-frame-0343.png) |
 
 *In each comparison, the original is above the divider and the corrected frame is below. Motion blur remains, because correcting motion blur is outside the scope of this project. In the original, notice the slanted, distorted shapes caused by camera motion and rolling shutter. In the corrected frame, the objects are back to their true shape, because each image row has been shifted horizontally to compensate for the rolling-shutter delay — the lower the row, the larger the shift. The black triangles at the edges are areas that no captured row maps into after
 shifting.*
